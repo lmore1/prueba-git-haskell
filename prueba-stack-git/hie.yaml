@@ -1,0 +1,7 @@
+cradle:
+  stack:
+    - path: "./src"
+      component: "prueba-stack-git:lib"
+
+    - path: "./test"
+      component: "prueba-stack-git:test:prueba-stack-git-test"
